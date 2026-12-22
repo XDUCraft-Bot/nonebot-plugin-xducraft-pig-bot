@@ -22,7 +22,7 @@ jobs:
       - name: Upgrade pip
         run: python -m pip install --upgrade pip
       - name: Install released Core
-        run: python -m pip install 'nonebot-plugin-xducraft-core[onebot] @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-core.git@v0.3.0'
+        run: python -m pip install 'nonebot-plugin-xducraft-core[onebot] @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-core.git@v0.3.0'
       - name: Install package and development dependencies
         run: python -m pip install -e '.[dev]'
       - name: Run tests

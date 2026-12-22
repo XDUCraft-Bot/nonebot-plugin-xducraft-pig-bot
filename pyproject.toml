@@ -20,7 +20,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/FlyingPig278/nonebot-plugin-xducraft-pig-bot"
+Repository = "https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-pig-bot"
 
 [project.optional-dependencies]
 dev = [

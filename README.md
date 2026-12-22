@@ -4,7 +4,7 @@
 
 支持从 PigHub 检索匹配的表情图片，并支持通过 APScheduler 定时任务每 6 小时向开启推送的群发送随机猪猪图。
 
-运行整套机器人请看 [FlyingPig278/XDUCraft-bot](https://github.com/FlyingPig278/XDUCraft-bot)。
+运行整套机器人请看 [XDUCraft-Bot/XDUCraft-bot](https://github.com/XDUCraft-Bot/XDUCraft-bot)。
 
 ## 安装与加载
 
@@ -15,8 +15,8 @@
 在现有的 NoneBot 2.4.x 环境中，先安装 Core 核心包，再安装本插件：
 
 ```bash
-pip install "nonebot-plugin-xducraft-core[onebot] @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-core.git@v0.3.0"
-pip install "nonebot-plugin-xducraft-pig-bot @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-pig-bot.git@v0.1.0"
+pip install "nonebot-plugin-xducraft-core[onebot] @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-core.git@v0.3.0"
+pip install "nonebot-plugin-xducraft-pig-bot @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-pig-bot.git@v0.1.0"
 ```
 
 ### 2. 配置插件加载
@@ -46,14 +46,14 @@ plugins = [
 
 方式一：使用 Web 管理面板（推荐）
 
-如果配置了 [nonebot-plugin-xducraft-admin](https://github.com/FlyingPig278/nonebot-plugin-xducraft-admin)，访问管理面板（默认地址 http://127.0.0.1:8765）：
+如果配置了 [nonebot-plugin-xducraft-admin](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-admin)，访问管理面板（默认地址 http://127.0.0.1:8765）：
 1. 在“插件”页面开启“猪猪图”全局开关。
 2. 在“群聊”页面选择对应群，开启本群的“猪猪图”插件总开关。
 3. 在群卡片中直接开启对应功能，或在群内使用指令管理功能开关。
 
 方式二：不使用 Web 管理面板
 
-如果不运行管理面板，请参考 Core 文档中的[不使用网页时启用插件](https://github.com/FlyingPig278/nonebot-plugin-xducraft-core#不使用网页时启用插件)。通过一次性脚本调用 Core 配置接口，同时开启全局插件开关、目标群插件总开关以及对应的群功能（`pig_query` 或 `pig_auto_push`）。由于 Core 会在前置检查中拦截未在群中启用的插件消息，且修改单项功能不会自动开启群总开关，必须在 Core 中完整配置。
+如果不运行管理面板，请参考 Core 文档中的[不使用网页时启用插件](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-core#不使用网页时启用插件)。通过一次性脚本调用 Core 配置接口，同时开启全局插件开关、目标群插件总开关以及对应的群功能（`pig_query` 或 `pig_auto_push`）。由于 Core 会在前置检查中拦截未在群中启用的插件消息，且修改单项功能不会自动开启群总开关，必须在 Core 中完整配置。
 
 ### 2. 指令列表与使用说明
 
@@ -66,7 +66,7 @@ plugins = [
 | `/pig auto on` / `off` | 群管理 / 群主 / 超管 | 开启或关闭本群定时自动推送功能 |
 | `/pig status` | 群管理 / 群主 / 超管 | 查看本群各项开关状态与配置参数 |
 
-若额外安装了 [nonebot-plugin-xducraft-features](https://github.com/FlyingPig278/nonebot-plugin-xducraft-features) 插件，管理员亦可在群内使用 `/功能 on 猪猪图查询` 或 `/功能 on 猪猪图推送` 开关对应功能。注意本插件包含多项独立功能，通过 `/功能` 指令修改单独功能不会自动开启群插件总开关。
+若额外安装了 [nonebot-plugin-xducraft-features](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-features) 插件，管理员亦可在群内使用 `/功能 on 猪猪图查询` 或 `/功能 on 猪猪图推送` 开关对应功能。注意本插件包含多项独立功能，通过 `/功能` 指令修改单独功能不会自动开启群插件总开关。
 
 ## 配置项说明
 
@@ -80,7 +80,7 @@ plugins = [
 克隆本仓库后，可以在本地虚拟环境中安装开发依赖并运行测试：
 
 ```bash
-pip install "nonebot-plugin-xducraft-core[onebot] @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-core.git@v0.3.0"
+pip install "nonebot-plugin-xducraft-core[onebot] @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-core.git@v0.3.0"
 pip install -e ".[dev]"
 pytest
 python -m build
